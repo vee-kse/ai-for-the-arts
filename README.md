@@ -26,7 +26,7 @@ This portfolio covers the machine learning workflow, critical reflection on AI, 
 
 | File | Source | Licence |
 |---|---|---|
-| data/picture1.jpg | Course Moodle, Lab Resources | [N/A |
+| data/picture1.jpg | Course Moodle, Lab Resources | N/A |
 | data/audio1.mid | Course Moodle, Lab Resources | N/A |
 | data/audio2.ogg | Mehmet Okonsar, https://en.wikipedia.org/wiki/File:GoldbergVariations_MehmetOkonsar-1of3_Var1to10.ogg | CC BY-SA 3.0 |
 | data/ml_workflow.png, data/llm_design_diagram.png | Created for this portfolio | MIT |
